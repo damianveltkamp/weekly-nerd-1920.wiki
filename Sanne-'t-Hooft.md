@@ -18,3 +18,8 @@ Sanne liet aan de hand van zijn eigen werk zien hoe krachtig css is. Een heel mo
 carousel kon genereren [carousel generator](https://www.sinds1971.nl/fvd/rondje/index.html). Sanne liet zien dat hij door middel van
 css perspective in 3d een carousel kon genereren, hiervoor had hij eerst op klad papier berekeningen gemaakt waardoor de kaarten in de carousel altijd
 perfect zouden staan.
+
+### Conclusie
+Sanne heeft vooral tijdens zijn presentatie aangetoond dat kleine interacties de user experience van je site kunnen verbeteren. Ook
+wilde hij ons benadrukken dat het belangrijk is om te begrijpen wat een gebruiker precies wilt zodat je gericht designs kan maken die
+de levens van de gebruiker een stukje makkelijker maakt.
