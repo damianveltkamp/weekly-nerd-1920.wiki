@@ -175,7 +175,7 @@ When you open up Neovim for the first time you will have a bare bone text editor
 <details>
 <summary>Before</summary>
 
-TODO IMAGE BEFORE
+![vim-nosettings](https://user-images.githubusercontent.com/19706066/85280647-d0366880-b488-11ea-8d4b-02e0506f8175.png)
 </details>
 
 ##
@@ -212,7 +212,7 @@ My setup has a lot more plugins and setting enabled but its recommended to gradu
 <details>
 <summary>After</summary>
 
-TODO IMAGE AFTER
+![vim-allsettings](https://user-images.githubusercontent.com/19706066/85280640-cd3b7800-b488-11ea-92ad-6407089c22ed.png)
 </details>
 
 -----
