@@ -212,7 +212,7 @@ My setup has a lot more plugins and setting enabled but its recommended to gradu
 <details>
 <summary>After</summary>
 
-![vim-allsettings](https://user-images.githubusercontent.com/19706066/85280640-cd3b7800-b488-11ea-92ad-6407089c22ed.png)
+![vim-setting](https://user-images.githubusercontent.com/19706066/85280832-391de080-b489-11ea-9605-7d91c6393cba.png)
 </details>
 
 -----
