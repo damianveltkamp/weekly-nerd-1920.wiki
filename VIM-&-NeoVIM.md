@@ -168,3 +168,48 @@ Yanks a word and puts it into your clipboard for pasing.
 __yy__
 
 Yanks the whole line your cursor is on.
+
+### Setting up Neovim to make it more sane
+When you open up Neovim for the first time you will have a bare bone text editor that does not have a lot of functionality, luckily you can customize the editor completely to your liking.
+
+<details>
+<summary>Before</summary>
+
+TODO IMAGE BEFORE
+</details>
+##
+
+__Customizing__
+
+In order to customize your editor you need to make a ~/.vimrc file, in this file you can put all of the settings you want for your editor. This is also the place where you can list the plugins you want to install.
+The most important settings in my opinion are:
+
+* Enabling line numbers
+* Enabling relative line numbers
+* Setting a theme
+* Enabling mouse mode (handy for when someone else needs to navigate via your editor)
+* Setting a tabstop and tabwidth (this is the amount of spaces you get when pressing tab)
+
+__Plugins__
+
+To make your life a lot easier you can download plugins, here is a list of plugins i use and think are needed to make NeoVIM into a good code editor.
+
+* VIM fugitive (git integration)
+* Emmet vim (html emmiting)
+* Fzf (fuzzy file finder)
+* Coc (programming language server with autocompletion)
+* Auto pairs (Opens and closes brackets and quotes)
+* Nerdtree (file tree navigator useful when exploring unknown codebase)
+* Lightline (status line underneath the editor that shows current branch, vim mode and other useful information)
+* Quickscope (lets you find characters in line when searching with "f" key by highlighting first occurrence of character)
+
+
+__My setup__
+
+My setup has a lot more plugins and setting enabled but its recommended to gradually build up your own setup and start small, you don't want to get overwhelmed.
+
+<details>
+<summary>After</summary>
+
+TODO IMAGE AFTER
+</details>
