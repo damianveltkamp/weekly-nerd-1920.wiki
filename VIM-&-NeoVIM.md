@@ -67,14 +67,17 @@ __h__
 
 Moves the cursor 1 character to the left.
 
+##
 __j__
 
 Moves the cursor 1 line down.
 
+##
 __k__
 
 Moves the cursor 1 line up.
 
+##
 __l__
 
 Moves the cursor 1 character to the right.
@@ -88,6 +91,7 @@ __w__
 
 By pressing w you move 1 word forward to the beginning of the next word.
 
+##
 __b__
 
 Exactly the opposite of w, moves you 1 word backwads to the beginning of the previous word.
@@ -96,14 +100,17 @@ __A__
 
 Moves your cursor to the last character on the line and places you into insert mode, handy for when you have to add a word to the end of a line.
 
+##
 __I__
 
 Exactly the opposite of A, moves you to the beginning and puts you into insert mode.
 
+##
 __f__
 
 With f you can search for a character in the line to the right of your cursor, so lets say you want to edit a line that has a function and inside that funtion you have the string literals "". You can press f " and you will jump to that string literal inside the function call.
 
+##
 __F__
 
 Exactly the opposite of f, searches the line to the left of your cursor.
@@ -115,6 +122,7 @@ __{__
 
 Moves you up a paragraph
 
+##
 __}__
 
 Moves you down a paragraph
@@ -124,6 +132,7 @@ __Combining j with line numbers__
 I already explained that j moves the cursor down a line, you can combine this with pressing a number. This works really nice when you have line numbers enabled.
 You can then see that a line you want to edit is 10 lines down so you press "10 j"
 
+##
 __Bombining K with line numbers__
 
 Exactly the opposite of j with line numbers, this moves you up the amount of lines you pressed.
