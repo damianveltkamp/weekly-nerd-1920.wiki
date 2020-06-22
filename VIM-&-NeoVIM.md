@@ -19,6 +19,31 @@ NeoVIM being maintained by a group of open source coders and over the years they
 
 So I decided to choose for NeoVIM as my text editor.
 
+## Modes
+Before going any further it is important to understand that in VIM you have modes, these modes can be seen at the bottom left of the editor and indicate what actions you can do.
+The most important modes to know are
+
+__Normal mode__
+
+You start out in normal mode when opening the text editor, this mode is use to navigate through your text.
+
+__Insert mode__
+
+You get into insert mode by pressing the 'i' character on your keyboard, when you are in insert mode you can type and add characters to your document like you would in any other editor.
+
+__Visual line wise mode__
+
+You can co into visual line wise mode by pressing 'shift v' you can then select lines of text like you would when clicking and dragging your mouse in other editors.
+
+__Visual block mode__
+
+You can go into visual block mode by pressing 'ctrl v' this behaves the same as doing a ctrl left click in visual studio code.
+
+__Command mode__
+
+To enter into command mode you need to press ':' when you are in normal mode, you can do command line commands like you would normally do in your terminal so this solves the issue
+I had with having to alt tab to get to my terminal and do git commands when I was using visual studio code.
+
 ## Throwing away my mouse
 A perk of using a text editor that is based on VIM is that you can do all of your movements from your keyboard, you no longer have to use your mouse to navigate your code.
 But how does movement work in such a editor?
@@ -41,3 +66,5 @@ Moves the cursor 1 line up.
 __L__
 
 Moves the cursor 1 character to the right.
+
+When you see these basic movement keys you might think this is really inefficient and that is true, but luckily this is not the only way to navigate your text.
