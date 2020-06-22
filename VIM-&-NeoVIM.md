@@ -139,3 +139,32 @@ You can then see that a line you want to edit is 10 lines down so you press "10 
 __Bombining K with line numbers__
 
 Exactly the opposite of j with line numbers, this moves you up the amount of lines you pressed.
+
+-----
+
+### Other useful commands
+Now that we know how to enter into different modes and how to do the basic movements of VIM we need to start to learn how to efficiently edit text.
+There are a few ways of efficiently editing text but the most important ones are.
+
+__caw__
+
+When pressing "c a w" you are changing a word that is underneath your cursor. You might have noticed that VIM key commands are pretty logical because they are mostely
+just abbreviations of a sentence. So if you want to change a word you type the abbreviation of that which is "c a w".
+
+##
+__daw__
+
+This key combination lets you delete a word that is underneath your cursor.
+
+
+Now we only need to know how to copy words or lines of text, VIM also has commands for this.
+Copying in VIM is 'yanking' so the abbreviation of that is the 'y' key, you can then combine this with 'a w' to yank a word.
+
+__yaw__
+
+Yanks a word and puts it into your clipboard for pasing.
+
+##
+__yy__
+
+Yanks the whole line your cursor is on.
