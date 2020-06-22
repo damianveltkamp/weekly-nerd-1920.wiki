@@ -169,7 +169,7 @@ __yy__
 
 Yanks the whole line your cursor is on.
 
-### Setting up Neovim to make it more sane
+## Setting up Neovim to make it more sane
 When you open up Neovim for the first time you will have a bare bone text editor that does not have a lot of functionality, luckily you can customize the editor completely to your liking.
 
 <details>
@@ -180,7 +180,7 @@ TODO IMAGE BEFORE
 
 ##
 
-__Customizing__
+### Customizing
 
 In order to customize your editor you need to make a ~/.vimrc file, in this file you can put all of the settings you want for your editor. This is also the place where you can list the plugins you want to install.
 The most important settings in my opinion are:
@@ -191,7 +191,7 @@ The most important settings in my opinion are:
 * Enabling mouse mode (handy for when someone else needs to navigate via your editor)
 * Setting a tabstop and tabwidth (this is the amount of spaces you get when pressing tab)
 
-__Plugins__
+### Plugins
 
 To make your life a lot easier you can download plugins, here is a list of plugins i use and think are needed to make NeoVIM into a good code editor.
 
@@ -205,7 +205,7 @@ To make your life a lot easier you can download plugins, here is a list of plugi
 * Quickscope (lets you find characters in line when searching with "f" key by highlighting first occurrence of character)
 
 
-__My setup__
+### My setup
 
 My setup has a lot more plugins and setting enabled but its recommended to gradually build up your own setup and start small, you don't want to get overwhelmed.
 
@@ -214,3 +214,11 @@ My setup has a lot more plugins and setting enabled but its recommended to gradu
 
 TODO IMAGE AFTER
 </details>
+
+-----
+
+## Conclusion
+Since I have been using NeoVIM I have noticed I got way faster with editing code and deploying code on github all from my terminal. I no longer have to alt tab to do my git commands and can do it all whilst not having to touch my mouse.
+I have also integrated TMUX into my workflow and this makes it possible for me to have multiple sessions inside my terminal so I can switch really quickly between work spaces. But thats a story for another time.
+Im glad I started looking into ways to make my workflow more pleasurable for me to work with and I can recommend for everyone that is into coding to do the same and invest time into improving your setup. You only spend 8 hours a day
+looking at your setup so you better make it look nice.
