@@ -6,6 +6,8 @@ and get rid of the annoyances I had with visual studio code.
 I had previously heard about a text editor that you can use from inside your terminal called VIM, so I started researching what VIM actually is and how I would be able to use that in my
 workflow.
 
+-----
+
 ## VIM
 VIM stands for Vi IMproved, VI is a bare bone text editor which you can use from  inside your terminal that people still use today to edit files when connected to a remote server via ssh.
 So VIM is just a improved version of the VI text editor.
@@ -13,11 +15,15 @@ So VIM is just a improved version of the VI text editor.
 VIM is also available on all operating systems from the get go, you don't have to download it so this makes it really helpful for when you need to connect to a server or remote pc from inside your terminal.
 This means that you always have your editor no matter what.
 
+-----
+
 ## NeoVIM
 Because VIM is a really old text editor the code behind is is not optimized, this is where NeoVIM saves the day. NeoVIM is a open source project based on the VIM text editor.
 NeoVIM being maintained by a group of open source coders and over the years they have improved the project by a lot.
 
 So I decided to choose for NeoVIM as my text editor.
+
+-----
 
 ## Modes
 Before going any further it is important to understand that in VIM you have modes, these modes can be seen at the bottom left of the editor and indicate what actions you can do.
