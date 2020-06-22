@@ -177,6 +177,7 @@ When you open up Neovim for the first time you will have a bare bone text editor
 
 TODO IMAGE BEFORE
 </details>
+
 ##
 
 __Customizing__
