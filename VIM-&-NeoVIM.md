@@ -48,6 +48,8 @@ __Command mode__
 To enter into command mode you need to press ':' when you are in normal mode, you can do command line commands like you would normally do in your terminal so this solves the issue
 I had with having to alt tab to get to my terminal and do git commands when I was using visual studio code.
 
+-----
+
 ## Throwing away my mouse
 A perk of using a text editor that is based on VIM is that you can do all of your movements from your keyboard, you no longer have to use your mouse to navigate your code.
 But how does movement work in such a editor?
