@@ -115,6 +115,8 @@ __F__
 
 Exactly the opposite of f, searches the line to the left of your cursor.
 
+-----
+
 ### Vertical movement
 To efficiently navigate text vertically you have to know at least the following keys.
 
