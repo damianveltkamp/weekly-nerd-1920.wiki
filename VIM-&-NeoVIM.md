@@ -127,6 +127,7 @@ __}__
 
 Moves you down a paragraph
 
+##
 __Combining j with line numbers__
 
 I already explained that j moves the cursor down a line, you can combine this with pressing a number. This works really nice when you have line numbers enabled.
