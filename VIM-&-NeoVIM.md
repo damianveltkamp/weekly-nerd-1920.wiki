@@ -26,18 +26,22 @@ The most important modes to know are
 __Normal mode__
 
 You start out in normal mode when opening the text editor, this mode is use to navigate through your text.
+##
 
 __Insert mode__
 
 You get into insert mode by pressing the 'i' character on your keyboard, when you are in insert mode you can type and add characters to your document like you would in any other editor.
+##
 
 __Visual line wise mode__
 
 You can co into visual line wise mode by pressing 'shift v' you can then select lines of text like you would when clicking and dragging your mouse in other editors.
+##
 
 __Visual block mode__
 
 You can go into visual block mode by pressing 'ctrl v' this behaves the same as doing a ctrl left click in visual studio code.
+##
 
 __Command mode__
 
