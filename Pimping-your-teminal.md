@@ -31,14 +31,14 @@ What I also wanted to have was suggestions when I was typing out commands in my 
 based on previous commands I ran. I found a plug in that can make this work [Zsh autosuggestions](https://github.com/zsh-users/zsh-autosuggestions). So now when I was typing
 a command I would be able to see a suggestions and was able to chose that suggestion to run.
 
-TODO IMAGE SUGGESTION
+![suggestion](https://user-images.githubusercontent.com/19706066/85396076-6766f300-b551-11ea-8b4d-a412dcc71062.png)
 
 __Syntax highlighting__
 
 A problem I had when working in my terminal was typing out commands that were not valid, like typing "cs desktop" instead of "cd desktop" this would then waste time to retype the command.
 I searched for a way to combat this and found a plug in for this aswell called [Zsh syntax highlighting](https://github.com/zsh-users/zsh-syntax-highlighting). Now when I try to type a invalid command the color of the command I am typing turns red, indicating that this is invalid.
 
-TODO IMAGE SYNTAX HIGHLIGHTING
+![syntax](https://user-images.githubusercontent.com/19706066/85396024-54ecb980-b551-11ea-8b8f-e17115c678d2.png)
 
 __File searching__
 
@@ -57,6 +57,8 @@ export FZF_CTRL_T_COMMAND="$FZF_DEFAULT_COMMAND"
 
 ```
 
+![fzf](https://user-images.githubusercontent.com/19706066/85395865-15be6880-b551-11ea-8566-16fe27764076.png)
+
 __Content searching__
 
 Now that I had the functionality to quickly search for files I wanted a way of searching for content in files, I found out that ripgrep does this.
@@ -65,7 +67,7 @@ Now that I had the functionality to quickly search for files I wanted a way of s
 With ripgrep installed I was able to search for content in files and see where content is on my machine, I am able to pipe the results into fzf to make searching
 even more easy. In the image blow you can see that I am searching on my machine in every file for the text transform and I get a list of files that have transform in them as a result. Now I know of all the files that have transform's in them.
 
-TODO IMAGE RIPGREP INTO FZF
+![ripgrep](https://user-images.githubusercontent.com/19706066/85395937-31c20a00-b551-11ea-9872-74179855afae.png)
 
 __Process killing__
 
@@ -76,7 +78,7 @@ In the article they give the code of a wrapper that enables this functionality, 
 
 So I added the wrapper to my config and now when I type the command kp i get a list of processes in fzf which I can search and terminate.
 
-TODO KP IMAGE KILLING
+![kp](https://user-images.githubusercontent.com/19706066/85395732-df80e900-b550-11ea-9192-5389a1699ab3.png)
 
 __Fast git pushing__
 
