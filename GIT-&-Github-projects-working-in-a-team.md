@@ -21,7 +21,7 @@ After making the board we had to populate it with issues, we always made sure to
 <details>
 <summary>Issue example</summary>
 
-TODO IMAGE OF ISSUE
+![issue](https://user-images.githubusercontent.com/19706066/85387076-ac385d00-b544-11ea-802a-0a0355fc63db.png)
 </details>
 
 So now we had a repository with a project board populated with issues/todo's we knew we had to fix during the first week, now it was time to start doing some work.
@@ -29,7 +29,7 @@ So now we had a repository with a project board populated with issues/todo's we 
 <details>
 <summary>Project board</summary>
 
-TODO PROJECT BOARD IMAGE
+![projectboard](https://user-images.githubusercontent.com/19706066/85387096-b22e3e00-b544-11ea-81db-1d0c16a7e653.png)
 </details>
 
 ## How to do work
@@ -42,7 +42,7 @@ Having to review a giant bulk of code in 1 go is time consuming and can cause mo
 <details>
 <summary>Commit example</summary>
 
-TODO COMMIT EXAMPLE
+![commit](https://user-images.githubusercontent.com/19706066/85387176-cbcf8580-b544-11ea-882b-13e66abea696.png)
 </details>
 
 ## How to get your work onto the repository
@@ -52,7 +52,13 @@ First thing you should do as a reviewer is checking if all the code has been wri
 Then if there are any merge conflicts resolve them and merge the changes with master, after the successful merge you can put the issue into done and close it.
 
 <details>
-<summary>Pull request example</summary>
+<summary>Pull requests</summary>
 
-TODO PULL REQUEST EXAMPLE
+![pullrequests](https://user-images.githubusercontent.com/19706066/85387323-f8839d00-b544-11ea-844f-2191f1d3592d.png)
 </details>
+
+## Conclusion
+Working together on a project with Github and GIT is really nice if you make some clear rules on how to work together. If you set up the repository
+like we did working together would be no problem as long as everyone in the project follows the rules and writes good commits, works on branches and writes good issues.
+This was the first time working in a team, and I really liked it I got way more work done and we managed to build a really nice application during the 5 week period we had.
+This project also prepared me for my internship where I will have to work in teams on Github, so now I know what to do and how to work.
